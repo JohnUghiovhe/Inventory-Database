@@ -4,8 +4,8 @@
   "description": "An inventory management system for managing items and orders.",
   "main": "app.js",
   "scripts": {
-    "start": "node src/app.js",
-    "dev": "nodemon src/app.js"
+    "start": "node init && node src/app.js",
+    "dev": "node init && nodemon src/app.js"
   },
   "author": "John Ughiovhe",
   "license": "ISC",

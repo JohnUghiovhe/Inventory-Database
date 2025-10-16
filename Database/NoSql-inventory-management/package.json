@@ -4,13 +4,14 @@
   "description": "An inventory management system using NoSQL database.",
   "main": "app.js",
   "scripts": {
-    "start": "node app.js",
+    "start": "node init && node app.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "express": "^5.1.0",
     "body-parser": "^2.2.0",
     "dotenv": "^17.2.1",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
     "mongoose": "^8.18.0",
     "nodemon": "^3.1.10"
   },
